@@ -420,3 +420,5 @@ https://www.syncfusion.com/forums/160679/lazy-loading-in-angular-grid
 https://www.syncfusion.com/forums/blazor-components
 https://www.syncfusion.com/forums/
 https://www.syncfusion.com/forums/139361/add-clear-icon-in-search-in-asp-net-mvc-grid
+https://www.syncfusion.com/forums/wpf
+https://www.syncfusion.com/forums/windowsforms
