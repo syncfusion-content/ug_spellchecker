@@ -1,0 +1,6 @@
+apm
+Lockfile
+claude
+deps
+unencoded
+hardcoded

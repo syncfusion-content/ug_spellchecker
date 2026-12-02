@@ -6,3 +6,5 @@ codestudio
 dotnet
 aspnetcore
 aspnetmvc
+dnx
+Ps
