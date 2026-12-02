@@ -82,3 +82,6 @@ allpages
 filterchoicerequest
 filtersearchbegin
 greaterthan
+deselectable
+Deselectable
+isRowNonDeselectable
