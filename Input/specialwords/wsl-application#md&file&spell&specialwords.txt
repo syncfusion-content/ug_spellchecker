@@ -4,3 +4,4 @@ usr
 wsl
 ubuntu
 Ubuntu
+wget
