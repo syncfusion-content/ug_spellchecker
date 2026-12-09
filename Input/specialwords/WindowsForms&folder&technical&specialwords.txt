@@ -29,7 +29,6 @@ susceptance
 Uni
 sfdotnet
 repos
-stdin
 claude
 vbproj
 Cli
