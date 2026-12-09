@@ -6,6 +6,5 @@ Caros
 sfdotnet
 repos
 claude
-symlink
 winui
 Cli
