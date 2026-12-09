@@ -3,3 +3,8 @@ Flyout
 UmAlQuraCalendar
 Qura
 Caros
+sfdotnet
+repos
+claude
+winui
+Cli
