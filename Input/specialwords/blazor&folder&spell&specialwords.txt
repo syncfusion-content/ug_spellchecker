@@ -164,3 +164,7 @@ agentic
 Agentic
 sfgrid
 Nav
+sfdotnet
+Cli
+mcp
+stdin
