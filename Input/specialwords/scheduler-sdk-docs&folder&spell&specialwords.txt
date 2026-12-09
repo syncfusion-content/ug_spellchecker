@@ -12,3 +12,6 @@ scheduleobj
 databind
 tbody
 Scaffolder
+nextjs
+npmjs
+jsx
