@@ -13,3 +13,5 @@ Harf
 jsx
 dev
 pptxeditor
+potm
+auto shapes
