@@ -4,3 +4,8 @@ fs
 maxfile
 attachmentsettings
 gpt
+diff
+Ka
+katex
+Recents
+nav
