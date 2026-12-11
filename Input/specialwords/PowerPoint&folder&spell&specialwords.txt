@@ -15,4 +15,3 @@ dev
 pptxeditor
 potm
 auto shapes
-viewports
