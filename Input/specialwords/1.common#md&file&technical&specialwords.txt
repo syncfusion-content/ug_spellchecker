@@ -3,6 +3,3 @@ Angular
 ReactJS
 ejclick
 ejchange
-Mail merge
-Mail Merge
-mail merge
