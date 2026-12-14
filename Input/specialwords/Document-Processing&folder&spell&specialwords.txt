@@ -44,3 +44,6 @@ md
 jsx
 Dsig
 Epes
+docxrenderer
+fileutils
+tsconfig
