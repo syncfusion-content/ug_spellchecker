@@ -40,3 +40,6 @@ pycache
 cellwidth
 cellheight
 Mcp
+axisbreaks
+axisbreak
+primaryyaxis
