@@ -13,3 +13,10 @@ cy
 fx
 fy
 de
+lifecycle
+pseudostate
+pseudostates
+Pseudostate
+substate
+sm
+Reparent
