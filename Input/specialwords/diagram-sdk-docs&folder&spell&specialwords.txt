@@ -14,7 +14,6 @@ fx
 fy
 de
 lifecycle
-pseudostate
 pseudostates
 Pseudostate
 substate
