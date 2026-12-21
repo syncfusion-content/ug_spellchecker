@@ -85,3 +85,5 @@ greaterthan
 deselectable
 Deselectable
 isRowNonDeselectable
+Delivr
+duckdb
