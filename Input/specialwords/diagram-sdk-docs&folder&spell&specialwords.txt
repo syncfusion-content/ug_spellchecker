@@ -13,3 +13,9 @@ cy
 fx
 fy
 de
+lifecycle
+pseudostates
+Pseudostate
+substate
+sm
+Reparent
