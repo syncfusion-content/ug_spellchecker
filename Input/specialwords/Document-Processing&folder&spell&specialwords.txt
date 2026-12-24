@@ -47,3 +47,8 @@ Epes
 docxrenderer
 fileutils
 tsconfig
+dclg
+dclx
+Dclg
+Dclx
+DocLang
