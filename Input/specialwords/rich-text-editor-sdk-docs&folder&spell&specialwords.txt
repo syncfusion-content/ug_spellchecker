@@ -56,3 +56,7 @@ keyup
 sms
 headlesseditor
 interactivechat
+Nuxt
+gzipped
+Gzipped
+Bundlejs
