@@ -2,3 +2,6 @@ Yjs
 websocket
 crypto
 md
+ltr
+preload
+vimeo
