@@ -44,3 +44,4 @@ axisbreaks
 axisbreak
 primaryyaxis
 ssr
+tooltipsettings
