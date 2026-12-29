@@ -45,4 +45,3 @@ axisbreak
 primaryyaxis
 ssr
 tooltipsettings
-aerialwithlabel
