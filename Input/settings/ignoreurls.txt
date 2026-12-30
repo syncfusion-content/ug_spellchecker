@@ -422,3 +422,7 @@ https://www.syncfusion.com/forums/
 https://www.syncfusion.com/forums/139361/add-clear-icon-in-search-in-asp-net-mvc-grid
 https://www.syncfusion.com/forums/wpf
 https://www.syncfusion.com/forums/windowsforms
+https://help.syncfusion.com/cr/document-processing/Syncfusion.Pdf.Security.PdfCertificate.html#Syncfusion_Pdf_Security_PdfCertificate_SubjectName
+https://help.syncfusion.com/cr/document-processing/Syncfusion.Pdf.Security.PdfCertificate.html#Syncfusion_Pdf_Security_PdfCertificate_IssuerName
+https://help.syncfusion.com/cr/document-processing/Syncfusion.Pdf.Security.PdfCertificate.html#Syncfusion_Pdf_Security_PdfCertificate_ValidTo
+https://help.syncfusion.com/cr/document-processing/Syncfusion.Pdf.PdfColorSpace.html
